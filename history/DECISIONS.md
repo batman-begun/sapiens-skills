@@ -12,3 +12,4 @@
 | ADR-008 | APPROVED | Owner requested creating the Sapiens Skills GitHub repository on 2026-12-07. |
 | ADR-009 | PROPOSED | Use a private working repository pending owner approval of public scope and licenses. The initial import uses the public-candidate package. |
 | ADR-010 | PROPOSED | Use a static 3D cutaway as an optional companion to the four-layer diagram. Preserve the six moves in the canonical skill. |
+| ADR-011 | APPROVED | Add Klein Explorer as Skill 002, adapting the owner's Batcave agent workflow into a human practice, with 3D and launch media. |

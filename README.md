@@ -32,11 +32,18 @@ A conversation about AI-driven labor migration took an unexpected turn when the 
 
 ![Feedback loop between a human and an AI, with amplification and drift](assets/diagrams/cognitive-feedback.svg)
 
+## Featured practice — Klein Explorer
+
+[![Klein Explorer. Give the question a second pass.](visualization/klein-explorer/klein-card.jpg)](skills/klein-explorer/SKILL.md)
+
+Once an idea starts steering what you look for, return to the brief and see what else fits. [Try the 15-minute exercise](skills/klein-explorer/EXERCISES.md) · [Explore the 3D model](visualization/klein-explorer/README.md)
+
 ## Skill registry
 
 | ID | Skill | Runtime | Status |
 | --- | --- | --- | --- |
 | SAPIENS-001 | [Cognitive Externalization](skills/cognitive-externalization/SKILL.md) | Human | Experimental |
+| SAPIENS-002 | [Klein Explorer](skills/klein-explorer/SKILL.md) | Human | Experimental |
 
 Machine-readable discovery: [catalog.json](catalog.json). No software installation or specific AI vendor is required.
 

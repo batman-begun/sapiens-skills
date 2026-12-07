@@ -63,6 +63,27 @@
       "bytes": 184720,
       "source": "visualization/build_scene.py",
       "status": "private-draft"
+    },
+    {
+      "path": "visualization/klein-explorer/klein-card.jpg",
+      "sha256": "7a13afc6b6cfcedecc50c422f1854faf88c2639bf92b006f990fdb8717b4a07e",
+      "bytes": 97317,
+      "source": "visualization/klein-explorer/build_card.py",
+      "status": "private-draft"
+    },
+    {
+      "path": "visualization/klein-explorer/klein-diorama.jpg",
+      "sha256": "e61c7d587a87bbadc13eeefa61af2953ede9a3a3a25a9f8e4476503b1d0e6c8b",
+      "bytes": 152562,
+      "source": "visualization/klein-explorer/build_scene.py",
+      "status": "private-draft"
+    },
+    {
+      "path": "visualization/klein-explorer/klein-two-passes.glb",
+      "sha256": "1a00edb4412f2e5034b30b1fd06c11e6777e8f55825e1645ec38682d4ae59eca",
+      "bytes": 55348,
+      "source": "visualization/klein-explorer/build_scene.py",
+      "status": "private-draft"
     }
   ]
 }

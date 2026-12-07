@@ -24,6 +24,29 @@
       ],
       "status": "experimental",
       "license": "pending-owner-approval"
+    },
+    {
+      "id": "SAPIENS-002",
+      "name": "klein-explorer",
+      "description": "Reopen an open-ended question, test the strongest rival and update a provisional decision on evidence.",
+      "entrypoint": "skills/klein-explorer/SKILL.md",
+      "version": "0.1.0",
+      "category": "cognition",
+      "tags": [
+        "research",
+        "reframing",
+        "counterevidence",
+        "decision-making"
+      ],
+      "runtime_requirements": [
+        "human-practice"
+      ],
+      "compatibility": [
+        "model-agnostic",
+        "partner-optional"
+      ],
+      "status": "experimental",
+      "license": "pending-owner-approval"
     }
   ]
 }

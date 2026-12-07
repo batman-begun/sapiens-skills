@@ -24,3 +24,10 @@ Không buộc đi tuần tự. Giai đoạn bảo toàn ý tưởng khác giai �
 [Skill 001 (EN)](skills/cognitive-externalization/SKILL.md) · [Bài tập (VI)](skills/cognitive-externalization/QUICKSTART.vi.md) · [Case genesis (EN)](examples/001-genesis-case.md) · [Tiêu chí đánh giá (EN)](skills/cognitive-externalization/EVALUATION.md)
 
 Đây là prototype v0.1, chưa kiểm định hiệu quả huấn luyện hoặc ảnh hưởng tới việc làm. Bản tiếng Việt là bản dẫn nhập, không phải bản dịch đầy đủ toàn bộ thư viện.
+
+
+## Skill 002 — Klein Explorer
+
+[![Klein Explorer — Khảo sát lại đề bài](visualization/klein-explorer/klein-card.jpg)](skills/klein-explorer/QUICKSTART.vi.md)
+
+Khi phương án đầu tiên bắt đầu chi phối những gì mình tìm kiếm, quay lại mục tiêu và ràng buộc để thử một hướng khác. [Bắt đầu bằng tiếng Việt](skills/klein-explorer/QUICKSTART.vi.md) · [Xem mô hình 3D](visualization/klein-explorer/README.md)

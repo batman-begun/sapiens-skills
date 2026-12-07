@@ -18,3 +18,9 @@
 - Clean Blender glTF reimport: PASS. Each of the four named layer groups has mesh children. Render-only cameras, lights and labels are absent from the GLB.
 - `python3 scripts/check_repo.py` and `python3 -m py_compile visualization/build_scene.py`: PASS.
 - This is a static local model. Rebuilding regenerates the two media files. For a bad published update, revert the visualization commit.
+
+## Klein Explorer
+- Blender 4.3.2 rebuilt the diorama and GLB; the binary has four named practice groups with children in addition to the display deck.
+- The 1280 × 640 promotional card was generated with Pillow and visually reviewed.
+- Repository structure and links were checked with `python3 scripts/check_repo.py`. Asset sizes and SHA-256 hashes were checked against the manifest.
+- No participant practice outcomes measured.
