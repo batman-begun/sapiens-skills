@@ -16,6 +16,8 @@ An idea is not always a sentence. It may be a scattered constellation of images,
 
 ![Four-layer conceptual model, from pre-linguistic thought to agentic execution](assets/diagrams/cognitive-layers.svg)
 
+[Explore the four-layer 3D model](visualization/README.md).
+
 CEP focuses on the first three layers. These are conceptual stages, not a validated neural model. The final layer, delegation, is downstream.
 
 ## The six moves

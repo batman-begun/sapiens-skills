@@ -8,6 +8,8 @@ Trong khi mọi người bận nâng cấp các tác tử, chúng ta quyết đ�
 
 ![Mô hình bốn tầng nhận thức](assets/diagrams/cognitive-layers.vi.svg)
 
+[Xem mô hình 3D bốn tầng](visualization/README.md).
+
 ## Bắt đầu thực hành
 
 1. Thiết lập không gian nhận thức chung.

@@ -49,6 +49,20 @@
       "bytes": 3217,
       "source": "new reconstruction from genesis conversation",
       "status": "draft-public-candidate"
+    },
+    {
+      "path": "visualization/sapiens-layers.glb",
+      "sha256": "e987d3b27d2baf44e35dcdebf183d1b7a99f370fddd58709a1947259c6ac9d04",
+      "bytes": 380384,
+      "source": "visualization/build_scene.py",
+      "status": "private-draft"
+    },
+    {
+      "path": "visualization/sapiens-layers.jpg",
+      "sha256": "615061bf4c840b298263727869ca302f236f202d5221de9bff67b4a9250131fb",
+      "bytes": 184720,
+      "source": "visualization/build_scene.py",
+      "status": "private-draft"
     }
   ]
 }
