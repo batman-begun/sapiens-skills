@@ -1,0 +1,23 @@
+{
+  "schema": "upr/1",
+  "project_id": "sapiens-skills",
+  "title": "Sapiens Skills",
+  "profiles": [
+    "knowledge",
+    "custom"
+  ],
+  "tier": "standard",
+  "lifecycle": "proposed",
+  "visibility": "private",
+  "skill_version": "1.2.0",
+  "roles": {
+    "intent": "intent/INTENT.md",
+    "context": "intent/CONTEXT.md",
+    "knowledge": "knowledge/INDEX.md",
+    "constraints": "knowledge/CONSTRAINTS.md",
+    "state": "state/STATUS.md",
+    "artifacts": "workspace/INDEX.md",
+    "verification": "verification/INDEX.md",
+    "evolution": "history/DECISIONS.md"
+  }
+}

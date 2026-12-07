@@ -1,0 +1,54 @@
+{
+  "schema": "sapiens/assets/v1",
+  "assets": [
+    {
+      "path": "assets/diagrams/cep-six-moves.svg",
+      "sha256": "327d4b5f89c0d2770fec6bd66f0e0b8ab5ac379fe2dd787b13789116ea6611af",
+      "bytes": 4630,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/diagrams/cognitive-feedback.svg",
+      "sha256": "54b0592c0788fd36c209ce88bc723c98924f9ed8a1cd7a6b725c8dd19a5d3cc3",
+      "bytes": 3405,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/diagrams/cognitive-layers.svg",
+      "sha256": "fafc51b08fae8daf9d0c9c9c25413d9938742928f0adc5c89420f71f15039f33",
+      "bytes": 6402,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/diagrams/cognitive-layers.vi.svg",
+      "sha256": "842a6205817aa1a0687695213faa187c7c63f5d0a9711bfe7623c9f9b2d31fb2",
+      "bytes": 6497,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/media/hero.svg",
+      "sha256": "30e03549c23a1b4130caa9a1098be55f153d278046eccda93209e11cf88dbaf1",
+      "bytes": 3198,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/media/social-preview.png",
+      "sha256": "097ea9cfd318a510c8a40d479b6137906121375c48358997422437176b850b79",
+      "bytes": 42891,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    },
+    {
+      "path": "assets/media/social-preview.svg",
+      "sha256": "ea04db47addf5a8999773eaccb63193808f6c424df4d1d8f5ae603e745698613",
+      "bytes": 3217,
+      "source": "new reconstruction from genesis conversation",
+      "status": "draft-public-candidate"
+    }
+  ]
+}

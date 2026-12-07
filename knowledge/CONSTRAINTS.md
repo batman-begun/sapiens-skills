@@ -1,0 +1,3 @@
+# CONSTRAINTS
+
+C-001 Human runtime: the learner is a human; AI is optional support. C-002 Formation and critique must be distinguished; fidelity does not imply truth. C-003 No claims of validated effectiveness, historical priority, or labor-market guarantees without evidence. C-004 Respect accessibility and linguistic diversity; no IQ or human-worth ranking. C-005 The owner authorized creating the GitHub repository. The bootstrap repository is private. Public release requires owner authorization for the publication scope and license. C-006 Private genesis screenshots are excluded by default and require explicit review before publication. C-007 Contributions must distinguish source observations, interpretations, hypotheses and revisions.

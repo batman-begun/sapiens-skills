@@ -1,0 +1,29 @@
+{
+  "schema": "sapiens-skills/catalog/v1",
+  "skills": [
+    {
+      "id": "SAPIENS-001",
+      "name": "cognitive-externalization",
+      "description": "Externalize partially formed human thought and calibrate meaning during dialogue before critique or delegation.",
+      "entrypoint": "skills/cognitive-externalization/SKILL.md",
+      "version": "0.1.0",
+      "category": "cognition",
+      "tags": [
+        "metacognition",
+        "articulation",
+        "cognitive-agency",
+        "human-ai-interaction"
+      ],
+      "runtime_requirements": [
+        "human-practice"
+      ],
+      "compatibility": [
+        "model-agnostic",
+        "partner-optional",
+        "text-or-visual-or-voice"
+      ],
+      "status": "experimental",
+      "license": "pending-owner-approval"
+    }
+  ]
+}

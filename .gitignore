@@ -1,0 +1,6 @@
+# Private local source material; never force-add without explicit review.
+genesis/private/
+__pycache__/
+*.pyc
+.env
+.DS_Store
